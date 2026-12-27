@@ -1,0 +1,8 @@
+{
+  "name": "sv-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "scripts": { "build": "python3 build.py" },
+  "devDependencies": { "esbuild": "0.28.2", "iverilog-wasm": "12.0.0-rc.1" }
+}
