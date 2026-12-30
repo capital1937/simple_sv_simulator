@@ -7,6 +7,14 @@ changed on 2026-12-27 (details at the top of that file).
 Emscripten and musl licences (MIT): third_party/licenses/
 Corresponding source: third_party/*.tar.gz
 
+synth_report.html embeds these third-party parts (licence texts in third_party/licenses/):
+  Yosys 0.70 (ISC), https://github.com/YosysHQ/yosys
+  ABC, built into Yosys (UC Berkeley licence), https://github.com/berkeley-abc/abc
+  YoWASP WebAssembly build and runtime (ISC), https://github.com/YoWASP
+  nanotar (MIT), https://github.com/unjs/nanotar
+  ASAP7 standard cell library, reduced (BSD 3-Clause), via OpenROAD-flow-scripts
+This list names the main parts and is not a full audit of what the WebAssembly files contain.
+
 The notice below is from the iverilog-wasm package. Its written offer is made by that project's authors.
 ----------------------------------------------------------------------
 
