@@ -2,10 +2,11 @@
 
 Compile, simulate and debug Verilog/SystemVerilog in a single web page. It works offline.
 It runs [Icarus Verilog](https://github.com/steveicarus/iverilog) 12, compiled to WebAssembly by
-[iverilog-wasm](https://github.com/aimarket/iverilog-wasm).
+[iverilog-wasm](https://github.com/aimarket/iverilog-wasm). And has Synthesis script to check via Yosys tool with ASAP-7
 
 ## Use it
 Open `index.html` in a recent Chrome, Edge or Firefox. Load or paste a design and a testbench, then press **Run simulation**.
+[Try it](https://capital1937.github.io/simple_sv_simulator/)
 
 - Click the waveform for cursor A, Shift-click or right-click for cursor B
 - Signal values appear below each line of code
